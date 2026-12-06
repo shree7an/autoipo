@@ -27,6 +27,7 @@ This script automates logging into Meroshare and applying for IPOs or FPOs for l
 
 4. **Setup User Data**
 
+    Create a file named `credentials.json` in the same directory as the Python script and add your MeroShare account details in the following JSON format:
     ```json
     {
         "users": [
